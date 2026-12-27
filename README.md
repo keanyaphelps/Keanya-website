@@ -4,7 +4,7 @@ This is my personal website built with [Hugo](https://gohugo.io/) and deployed u
 
 ## 🌐 Live Site
 
-Visit the live website at: [https://keanyaphelps.com/](https://keanyaphelps.com/)
+Visit the live website at: [https://keanyaphelps.io/](https://keanyaphelps.io/)
 
 ## 🚀 Features
 

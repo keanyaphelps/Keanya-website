@@ -24,4 +24,4 @@ Book a 30-Minute Conversation
 
 You can reach me directly at:
 
-[keanya@keanyaphelps.com](mailto:keanya@keanyaphelps.com)
+[keanya@keanyaphelps.io](mailto:keanya@keanyaphelps.io)
